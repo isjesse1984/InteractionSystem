@@ -1,0 +1,1 @@
+{"name":"Phoretell.InteractionSystem.Editor","references":["Phoretell.InteractionSystem","Phoretell.InteractionSystem.UI","Phoretell.InteractionSystem.Examples"],"includePlatforms":["Editor"]}

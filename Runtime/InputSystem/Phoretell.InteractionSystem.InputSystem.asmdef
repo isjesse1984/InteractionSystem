@@ -1,0 +1,1 @@
+{"name":"Phoretell.InteractionSystem.InputSystem","references":["Phoretell.InteractionSystem","Unity.InputSystem"],"defineConstraints":["PHORETELL_INPUT_SYSTEM"],"versionDefines":[{"name":"com.unity.inputsystem","expression":"1.4.0","define":"PHORETELL_INPUT_SYSTEM"}]}

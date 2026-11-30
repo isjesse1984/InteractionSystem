@@ -1,0 +1,1 @@
+{"name":"Phoretell.InteractionSystem.PlayTests","references":["Phoretell.InteractionSystem","Phoretell.InteractionSystem.Examples"],"optionalUnityReferences":["TestAssemblies"],"defineConstraints":["UNITY_INCLUDE_TESTS"],"autoReferenced":false}

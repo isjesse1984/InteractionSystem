@@ -1,0 +1,1 @@
+{"name":"Phoretell.InteractionSystem.Tests","references":["Phoretell.InteractionSystem","Phoretell.InteractionSystem.Editor","Phoretell.InteractionSystem.Examples"],"includePlatforms":["Editor"],"optionalUnityReferences":["TestAssemblies"],"defineConstraints":["UNITY_INCLUDE_TESTS"],"autoReferenced":false}
