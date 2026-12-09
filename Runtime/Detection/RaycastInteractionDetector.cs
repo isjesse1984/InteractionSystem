@@ -34,11 +34,19 @@ namespace Phoretell.InteractionSystem
             if (count == 0) return false;
             var physicsHit = hits[0];
             for (int i = 1; i < count; i++)
-                if (hits[i].distance < physicsHit.distance || (hits[i].distance == physicsHit.distance && hits[i].collider.GetInstanceID() < physicsHit.collider.GetInstanceID())) physicsHit = hits[i];
+                if (hits[i].distance < physicsHit.distance || (hits[i].distance == physicsHit.distance && CompareColliderIds(hits[i].collider, physicsHit.collider) < 0)) physicsHit = hits[i];
             var target = TargetResolver ? (TargetResolver as IInteractionTargetResolver)?.Resolve(physicsHit.collider) : Resolve(physicsHit.collider);
             if (target == null || !target.Owner || !target.IsAvailable) return false;
             hit = new InteractionHit(target, physicsHit.collider.gameObject, physicsHit.point, physicsHit.normal, physicsHit.distance);
             LastHit = hit; return true;
+        }
+        static int CompareColliderIds(Collider first, Collider second)
+        {
+#if UNITY_6000_6_OR_NEWER
+            return first.GetEntityId().CompareTo(second.GetEntityId());
+#else
+            return first.GetInstanceID().CompareTo(second.GetInstanceID());
+#endif
         }
         public IInteractable Resolve(Collider collider)
         {
