@@ -1,0 +1,13 @@
+{
+  "name": "com.phoretell.interaction-system",
+  "version": "1.0.0",
+  "displayName": "Phoretell Interaction System",
+  "description": "Object interaction with raycast detection, press and hold gestures, conditions, setup tools and optional Input System integration.",
+  "unity": "2022.3",
+  "author": { "name": "Phoretell" },
+  "dependencies": {
+    "com.unity.modules.physics": "1.0.0",
+    "com.unity.modules.imgui": "1.0.0"
+  },
+  "keywords": ["interaction", "input", "gameplay", "phoretell"]
+}

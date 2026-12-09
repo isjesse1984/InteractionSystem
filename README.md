@@ -6,6 +6,8 @@ Let players look at an object and press, double-press, or hold a button to use i
 
 ## Start here
 
+Install through **Window → Package Manager → + → Install package from git URL** using `https://github.com/isjesse1984/InteractionSystem.git`, or import the complete folder with its metadata.
+
 1. **Try the demo:** open `Examples/InteractionDemo.unity`, enter Play Mode, and click the Game view. Use WASD to move, right-mouse drag to look, E to interact, and Q to inspect where supported.
 2. **Build your first interaction:** follow the [step-by-step User Guide](Documentation/UserGuide.md). It walks through pressing E to toggle a light, including the script and every event connection.
 3. **Add features:** once a simple press works, add conditions, cooldowns, alternate actions, or holds.
