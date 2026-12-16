@@ -7,6 +7,7 @@ namespace Phoretell.InteractionSystem.UI
     {
         public Interactor Interactor;
         public bool ShowAllActions = true;
+        public bool HideWhenNoTarget = true;
         [Range(200, 700)] public float Width = 380;
         readonly StringBuilder builder = new StringBuilder(512);
         string text = "Look at an interactable";
@@ -41,6 +42,13 @@ namespace Phoretell.InteractionSystem.UI
         void OnGUI()
         {
             if (!Interactor) return;
+            if (HideWhenNoTarget &&  (Interactor.Target == null || !Interactor.Target.Owner))
+            {
+                GUI.Label(new Rect(Screen.width / 2f - 6,
+                    Screen.height / 2f - 10, 20, 20), "+");
+
+                return;
+            }
             if (label == null) label = new GUIStyle(GUI.skin.label) { fontSize = 16, wordWrap = true, padding = new RectOffset(12, 12, 10, 10) };
             float width = Mathf.Min(Width, Screen.width - 24);
             float height = label.CalcHeight(new GUIContent(text), width) + 14;
